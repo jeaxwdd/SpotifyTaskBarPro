@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.agent-cache/
+dist/
+
+# per-user settings (window position, modes) - created on first run
+app/config.json
+
+# old preview captures, not used by the app (README media lives in docs/media)
+app/assets/*.png
