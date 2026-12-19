@@ -12,6 +12,8 @@
 
 <br><br><img src="docs/media/hero.gif" alt="demo" width="760">
 
+<a href="https://jeaxtech.org/apps/spotifytaskbarpro"><img alt="Download on jeaxtech.org" src="https://img.shields.io/badge/Download%20on-jeaxtech.org-8dff6a?style=for-the-badge&labelColor=0b1220"></a>
+
 </div>
 
 
